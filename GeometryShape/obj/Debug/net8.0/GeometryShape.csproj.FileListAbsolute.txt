@@ -1,0 +1,12 @@
+D:\окфкс\GeometryShape\GeometryShape\bin\Debug\net8.0\GeometryShape.deps.json
+D:\окфкс\GeometryShape\GeometryShape\bin\Debug\net8.0\GeometryShape.dll
+D:\окфкс\GeometryShape\GeometryShape\bin\Debug\net8.0\GeometryShape.pdb
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\GeometryShape.GeneratedMSBuildEditorConfig.editorconfig
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\GeometryShape.AssemblyInfoInputs.cache
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\GeometryShape.AssemblyInfo.cs
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\GeometryShape.csproj.CoreCompileInputs.cache
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\GeometryShape.sourcelink.json
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\GeometryShape.dll
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\refint\GeometryShape.dll
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\GeometryShape.pdb
+D:\окфкс\GeometryShape\GeometryShape\obj\Debug\net8.0\ref\GeometryShape.dll

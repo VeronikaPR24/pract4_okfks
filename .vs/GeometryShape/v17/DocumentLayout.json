@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|d:\\\u043E\u043A\u0444\u043A\u0441\\geometryshape\\geometryshape\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|solutionrelative:geometryshape\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FCB4C8D5-9CB2-4598-8FE4-CAF21D84BEA8}|TestProjectGeometryShape\\TestProjectGeometryShape.csproj|d:\\\u043E\u043A\u0444\u043A\u0441\\geometryshape\\testprojectgeometryshape\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB4C8D5-9CB2-4598-8FE4-CAF21D84BEA8}|TestProjectGeometryShape\\TestProjectGeometryShape.csproj|solutionrelative:testprojectgeometryshape\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|d:\\\u043E\u043A\u0444\u043A\u0441\\geometryshape\\geometryshape\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|solutionrelative:geometryshape\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|d:\\\u043E\u043A\u0444\u043A\u0441\\geometryshape\\geometryshape\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|solutionrelative:geometryshape\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|d:\\\u043E\u043A\u0444\u043A\u0441\\geometryshape\\geometryshape\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,17 +26,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 198,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\TestProjectGeometryShape\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestProjectGeometryShape\\UnitTest1.cs",
+              "ToolTip": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\TestProjectGeometryShape\\UnitTest1.cs",
+              "RelativeToolTip": "TestProjectGeometryShape\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:54:48.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Triangle.cs",
               "DocumentMoniker": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\GeometryShape\\Triangle.cs",
               "RelativeDocumentMoniker": "GeometryShape\\Triangle.cs",
               "ToolTip": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\GeometryShape\\Triangle.cs",
               "RelativeToolTip": "GeometryShape\\Triangle.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAmwBwAAABOAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAA8wCMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T19:39:50.543Z",
               "EditorCaption": ""
@@ -45,14 +66,14 @@
               "RelativeDocumentMoniker": "GeometryShape\\Rectangle.cs",
               "ToolTip": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\GeometryShape\\Rectangle.cs",
               "RelativeToolTip": "GeometryShape\\Rectangle.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBwAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T19:35:31.71Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Shape.cs",
               "DocumentMoniker": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\GeometryShape\\Shape.cs",
               "RelativeDocumentMoniker": "GeometryShape\\Shape.cs",
