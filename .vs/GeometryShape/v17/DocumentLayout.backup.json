@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|d:\\\u043E\u043A\u0444\u043A\u0441\\geometryshape\\geometryshape\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3C32290-D449-4520-8615-0D52E4014353}|GeometryShape\\GeometryShape.csproj|solutionrelative:geometryshape\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 198,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\GeometryShape\\Class1.cs",
+              "RelativeDocumentMoniker": "GeometryShape\\Class1.cs",
+              "ToolTip": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\GeometryShape\\Class1.cs",
+              "RelativeToolTip": "GeometryShape\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:31:42.763Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
