@@ -30,24 +30,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 198,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "UnitTest1.cs",
               "DocumentMoniker": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\TestProjectGeometryShape_2\\UnitTest1.cs",
               "RelativeDocumentMoniker": "TestProjectGeometryShape_2\\UnitTest1.cs",
-              "ToolTip": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\TestProjectGeometryShape_2\\UnitTest1.cs",
-              "RelativeToolTip": "TestProjectGeometryShape_2\\UnitTest1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "ToolTip": "D:\\\u043E\u043A\u0444\u043A\u0441\\GeometryShape\\TestProjectGeometryShape_2\\UnitTest1.cs*",
+              "RelativeToolTip": "TestProjectGeometryShape_2\\UnitTest1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-09T20:43:12.604Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
             },
             {
               "$type": "Document",
@@ -59,8 +59,7 @@
               "RelativeToolTip": "TestProjectGeometryShape\\UnitTest1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T19:54:48.545Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-09T19:54:48.545Z"
             },
             {
               "$type": "Document",
@@ -72,8 +71,7 @@
               "RelativeToolTip": "GeometryShape\\Triangle.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAmwCMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T19:39:50.543Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-09T19:39:50.543Z"
             },
             {
               "$type": "Document",

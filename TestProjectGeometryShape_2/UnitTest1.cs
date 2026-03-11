@@ -6,7 +6,7 @@ namespace TestProjectGeometryShape_2
         const double sideA = 3;
         const double sideB = 4;
         const double sideC = 5;
-        double expectedPerimeterFail = 35;
+        const double expectedPerimeterFail = 12;
         [Fact]
         public void CalculateTestTriangle_Area()
         {
