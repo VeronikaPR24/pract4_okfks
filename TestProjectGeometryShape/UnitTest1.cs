@@ -18,6 +18,7 @@ namespace TestProjectGeometryShape
             Assert.Throws<ArgumentException>(() => new Rectangle(width, height));
         }
 
+        [Theory]
         [InlineData(5, 1, 2)]
         [InlineData(0, 4, 5)]
         [InlineData(-3, 4, 5)]
